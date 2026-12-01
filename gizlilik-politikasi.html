@@ -1,0 +1,215 @@
+<title>Wordgig Gizlilik Politikası</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one readable column, a small brand header, Turkish first then English, sections as plain headed blocks. */
+:root {
+  --bg: #F7F8FC;
+  --surface: #FFFFFF;
+  --fg: #1A1F3D;
+  --dim: #5A6085;
+  --line: #DFE2F0;
+  --accent: #6B4EFF;
+  --gold: #E0A100;
+  --display: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0B1030; --surface: #141A44; --fg: #EEF0FF; --dim: #A9AED6; --line: #262D63; --accent: #A894FF; --gold: #FFB020;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0B1030; --surface: #141A44; --fg: #EEF0FF; --dim: #A9AED6; --line: #262D63; --accent: #A894FF; --gold: #FFB020;
+  color-scheme: dark;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 40px 64px; display: flex; flex-direction: column; gap: 28px; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+.mark { width: 34px; height: 34px; border-radius: 9px; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 18px; }
+.brand span { color: var(--gold); }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 5vw, 34px); line-height: 1.2; margin: 0; text-wrap: balance; }
+.meta { color: var(--dim); font-size: 14px; margin: 0; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav a { font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; background: var(--surface); }
+nav a:hover, nav a:focus-visible { border-color: var(--accent); outline: none; }
+.lang { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px clamp(18px, 4vw, 36px); display: flex; flex-direction: column; gap: 22px; }
+.lang > h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0; }
+section { display: flex; flex-direction: column; gap: 6px; }
+h3 { font-family: var(--display); font-weight: 600; font-size: 17px; margin: 0; }
+p, ul { margin: 0; }
+ul { padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+a { color: var(--accent); }
+.mail { font-weight: 600; user-select: all; }
+.summary { border-left: 3px solid var(--gold); padding-left: 14px; color: var(--fg); }
+footer { color: var(--dim); font-size: 13px; text-align: center; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="mark" aria-hidden="true">W</div>Word<span>gig</span></div>
+    <h1>Gizlilik Politikası · Privacy Policy</h1>
+    <p class="meta">Geliştirici / Developer: Happy Games · Yürürlük tarihi / Effective date: 30.11.2026</p>
+    <nav aria-label="Dil / Language">
+      <a href="#tr">Türkçe</a>
+      <a href="#en">English</a>
+    </nav>
+  </header>
+
+  <article class="lang" id="tr" lang="tr">
+    <h2>Türkçe</h2>
+    <p class="summary">Kısaca: Wordgig'de hesap açmazsın, e-postanı istemeyiz. Adını yalnızca isteğe bağlı olarak sertifika için yazarsın. İlerlemen telefonunda durur; telefonunda yedekleme açıksa bir kopyası Google hesabına yedeklenir. Reklamları Google AdMob gösterir ve bunun için cihazın reklam kimliğini kullanır.</p>
+
+    <section>
+      <h3>Bu politika neyi kapsar</h3>
+      <p>Bu metin, Happy Games tarafından geliştirilen Android uygulaması Wordgig'in (paket adı com.wordgig.game) hangi bilgileri nasıl kullandığını açıklar.</p>
+    </section>
+
+    <section>
+      <h3>Telefonunda saklanan bilgiler</h3>
+      <ul>
+        <li>Öğrendiğin kelimeler, level, seri, enerji ve seviye testi sonucun</li>
+        <li>Ayarların: tema, ses, uygulama dili, öğrendiğin dil, kelime süresi</li>
+        <li>Profil fotoğrafı ve çerçeve: Fotoğraf seçersen uygulamanın telefonundaki klasörüne kopyalanır.</li>
+        <li>Sertifika için yazdığın isim: telefonunda kalır. Sertifika görselini yalnızca sen paylaşırsan, paylaştığın kişiler görür.</li>
+      </ul>
+      <p>Bu bilgiler bize gönderilmez. Uygulamayı silince telefonundaki bilgiler silinir.</p>
+      <p>Telefonunda Android yedeklemesi açıksa bu bilgiler (profil fotoğrafı ve gönderilmeyi bekleyen kelime raporları dahil) Google tarafından Google hesabına yedeklenir ya da yeni telefonuna aktarılır; uygulamayı yeniden kurduğunda geri yüklenebilir. Biz bu yedeğe erişemeyiz. Yedeklemeyi telefonunun ayarlarından kapatabilir, yedekleri Google hesabından yönetebilirsin.</p>
+    </section>
+
+    <section>
+      <h3>Reklamlar (Google AdMob)</h3>
+      <p>Uygulama, ücretsiz kalabilmek için Google AdMob reklamları gösterir; örneğin enerjin bittiğinde izlediğin ödüllü reklamlar. Google, reklam göstermek ve ölçmek için cihazın reklam kimliğini, IP adresini ve cihaz bilgilerini (model, işletim sistemi, dil) işleyebilir. Bu bilgiler bize değil, Google'a gider.</p>
+      <ul>
+        <li>Google'ın bu verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+        <li>Kişiselleştirilmiş reklamları kapatmak veya reklam kimliğini silmek için telefonunda <em>Ayarlar → Gizlilik → Reklamlar</em> (veya <em>Google → Reklamlar</em>) bölümünü kullanabilirsin.</li>
+        <li>Avrupa Ekonomik Alanı, İngiltere veya İsviçre'deysen, ilk açılışta reklamlar için iznin sorulur. Kararını istediğin zaman uygulamada <em>Ayarlar → Reklam gizliliği</em> bölümünden değiştirebilirsin.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Günlük hatırlatma bildirimi</h3>
+      <p>İzin verirsen, günlük hedefini tamamlamadığın günlerde seçtiğin saatte telefonuna kısa bir hatırlatma bildirimi gelir. Bildirim tamamen telefonunda hazırlanır; bunun için hiçbir bilgi bize ya da başka birine gönderilmez. Hatırlatmayı uygulamada <em>Ayarlar → Günlük hatırlatma</em> bölümünden kapatabilir ya da saatini değiştirebilirsin.</p>
+    </section>
+
+    <section>
+      <h3>Kelime raporları</h3>
+      <p>Bir kelimeyi "Rapor et" ile bildirirsen şunlar gönderilir: kelime, ipucu, seçtiğin sebep, varsa yazdığın not, öğrendiğin dil ve uygulama sürümü. Raporlar Google Formlar aracılığıyla bize ulaşır. Adın, e-postan veya cihaz kimliğin gönderilmez. Not alanına kişisel bilgi yazmamanı rica ederiz.</p>
+    </section>
+
+    <section>
+      <h3>Seslendirme</h3>
+      <p>"Dinle" düğmesi telefonundaki metin okuma motorunu kullanır. Kelime bu motor tarafından okunur; Wordgig ses kaydı almaz ve mikrofon kullanmaz.</p>
+    </section>
+
+    <section>
+      <h3>Çökme ve performans bilgileri</h3>
+      <p>Google Play, uygulama çöktüğünde veya yanıt vermediğinde anonim teknik bilgileri (cihaz modeli, Android sürümü, hata kaydı) geliştiriciye gösterebilir. Bu bilgiler seni tanımlamaz ve yalnızca hataları düzeltmek için kullanılır.</p>
+    </section>
+
+    <section>
+      <h3>Çocuklar</h3>
+      <p>Wordgig yetişkinler için tasarlanmıştır ve 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek bilgi toplamayız.</p>
+    </section>
+
+    <section>
+      <h3>Hakların</h3>
+      <p>Kişisel verilerin korunması kanunları (KVKK, GDPR) kapsamındaki soruların veya taleplerin için bize yazabilirsin. Telefonunda saklanan bilgileri uygulamayı silerek, öğrenme ilerlemeni Ayarlar'daki "İlerlemeyi sıfırla" ile istediğin zaman silebilirsin. Google hesabındaki yedekler Google'ın yedekleme ayarlarından silinir.</p>
+    </section>
+
+    <section>
+      <h3>Değişiklikler</h3>
+      <p>Bu politikayı güncellersek yeni hali bu sayfada, yeni yürürlük tarihiyle yayınlanır.</p>
+    </section>
+
+    <section>
+      <h3>İletişim</h3>
+      <p>Happy Games · <span class="mail">wordgiginfo@gmail.com</span></p>
+    </section>
+  </article>
+
+  <article class="lang" id="en" lang="en">
+    <h2>English</h2>
+    <p class="summary">In short: Wordgig has no accounts and never asks for your email. You only type your name for a certificate, if you want one. Your progress is stored on your phone; if backup is turned on, a copy is backed up to your Google account. Ads are shown by Google AdMob, which uses your device's advertising ID.</p>
+
+    <section>
+      <h3>What this policy covers</h3>
+      <p>This policy explains what information Wordgig, the Android app by Happy Games (package name com.wordgig.game), uses and how.</p>
+    </section>
+
+    <section>
+      <h3>Information stored on your phone</h3>
+      <ul>
+        <li>Words you learned, level, streak, energy and placement test result</li>
+        <li>Your settings: theme, sound, app language, the language you learn, time per word</li>
+        <li>Profile photo and frame: If you pick a photo, it is copied into the app's folder on your phone.</li>
+        <li>The name you type for a certificate: it stays on your phone. Only the people you share the certificate image with see it.</li>
+      </ul>
+      <p>None of this is sent to us. Uninstalling the app deletes it from your phone.</p>
+      <p>If Android backup is turned on, Google backs this information up (including your profile photo and word reports waiting to be sent) to your Google account or transfers it to your new phone, and it can be restored when you reinstall the app. We cannot access this backup. You can turn backup off in your phone's settings and manage backups in your Google account.</p>
+    </section>
+
+    <section>
+      <h3>Ads (Google AdMob)</h3>
+      <p>To stay free, the app shows Google AdMob ads, for example the rewarded ads you can watch when your energy runs out. To serve and measure ads, Google may process your device's advertising ID, IP address and device information (model, operating system, language). This information goes to Google, not to us.</p>
+      <ul>
+        <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+        <li>To turn off personalised ads or delete your advertising ID, use <em>Settings → Privacy → Ads</em> (or <em>Google → Ads</em>) on your phone.</li>
+        <li>If you are in the European Economic Area, the UK or Switzerland, the app asks for your ad consent at the first start. You can change your choice at any time in the app under <em>Settings → Ad privacy</em>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Daily reminder notification</h3>
+      <p>If you allow it, on days when you have not reached your daily goal a short reminder notification appears at the time you choose. The notification is made entirely on your phone; no information is sent to us or anyone else for it. You can turn the reminder off or change its time in the app under <em>Settings → Daily reminder</em>.</p>
+    </section>
+
+    <section>
+      <h3>Word reports</h3>
+      <p>If you report a word with "Report", we receive the word, its clue, the reason you picked, your optional note, the language you learn and the app version, sent through Google Forms. Your name, email and device ID are not sent. Please don't write personal information in the note.</p>
+    </section>
+
+    <section>
+      <h3>Text to speech</h3>
+      <p>The "Listen" button uses your phone's text-to-speech engine. Wordgig does not record audio and does not use the microphone.</p>
+    </section>
+
+    <section>
+      <h3>Crash and performance data</h3>
+      <p>When the app crashes or stops responding, Google Play may show the developer anonymous technical data (device model, Android version, error log). It does not identify you and is used only to fix bugs.</p>
+    </section>
+
+    <section>
+      <h3>Children</h3>
+      <p>Wordgig is made for adults and is not directed at children under 13. We do not knowingly collect information from children.</p>
+    </section>
+
+    <section>
+      <h3>Your rights</h3>
+      <p>For questions or requests under data protection laws (such as GDPR or Turkey's KVKK), write to us. You can delete the data stored on your phone at any time by uninstalling the app, and your learning progress with "Reset progress" in Settings. Backups in your Google account are deleted through Google's backup settings.</p>
+    </section>
+
+    <section>
+      <h3>Changes</h3>
+      <p>If we update this policy, the new version is published on this page with a new effective date.</p>
+    </section>
+
+    <section>
+      <h3>Contact</h3>
+      <p>Happy Games · <span class="mail">wordgiginfo@gmail.com</span></p>
+    </section>
+  </article>
+
+  <footer>© 2026 Happy Games · Wordgig</footer>
+</div>
